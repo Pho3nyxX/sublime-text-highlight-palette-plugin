@@ -1,0 +1,36 @@
+{
+    "name": "Highlight Palette",
+    "extends": "Packages/Color Scheme - Default/Mariana.sublime-color-scheme",
+    "rules": [
+        {
+            "name": "Yellow Highlight",
+            "scope": "markup.highlight.yellow",
+            "background": "#FFF2A8"
+        },
+        {
+            "name": "Green Highlight",
+            "scope": "markup.highlight.green",
+            "background": "#B7F7C1"
+        },
+        {
+            "name": "Blue Highlight",
+            "scope": "markup.highlight.blue",
+            "background": "#B8DEFF"
+        },
+        {
+            "name": "Pink Highlight",
+            "scope": "markup.highlight.pink",
+            "background": "#FFC0CB"
+        },
+        {
+            "name": "Purple Highlight",
+            "scope": "markup.highlight.purple",
+            "background": "#DCC6FF"
+        },
+        {
+            "name": "Orange Highlight",
+            "scope": "markup.highlight.orange",
+            "background": "#FFD0A3"
+        }
+    ]
+}

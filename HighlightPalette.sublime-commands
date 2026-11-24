@@ -1,0 +1,10 @@
+[
+    {
+        "caption": "Show Highlight Palette",
+        "command": "show_highlight_palette"
+    },
+    {
+        "caption": "Remove Text Highlight",
+        "command": "remove_text_highlight"
+    }
+]

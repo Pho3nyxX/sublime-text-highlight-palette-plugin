@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.sublime-workspace
+*.tmp
+highlights.json
+*.highlights.json
+*.highlights.v2.json
